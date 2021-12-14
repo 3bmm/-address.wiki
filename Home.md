@@ -1,7 +1,7 @@
 迷妹网免翻墙地址发布页
 
 
-最新地址：https://3bmmyzv.life/
+最新地址：https://3bmmyme.life/
 
 
 本页每日更新迷妹最新地址
