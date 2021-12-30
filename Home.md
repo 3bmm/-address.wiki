@@ -1,7 +1,7 @@
 迷妹网免翻墙地址发布页
 
 (2021.12.28)
-最新地址：https://3bmmfyzy.life/
+最新地址：https://3bmmamdg.life/
 
 
 本页每日更新迷妹最新地址
