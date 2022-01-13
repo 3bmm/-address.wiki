@@ -1,7 +1,7 @@
 迷妹网免翻墙地址发布页
 
 (2022.01.13)
-最新地址：https://3bmmkuwa.life/
+最新地址：https://3bmmukyz.life/
 
 
 本页每日更新迷妹最新地址
