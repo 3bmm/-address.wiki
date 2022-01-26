@@ -1,7 +1,7 @@
 迷妹网免翻墙地址发布页
 
 (2022.01.26)
-最新地址：https://3bmmzmsj.life/
+最新地址：https://3bmmtivg.life/
 
 
 本页每日更新迷妹最新地址
