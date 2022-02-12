@@ -1,7 +1,7 @@
 迷妹网免翻墙地址发布页
 
 (2022.02.12)
-最新地址：https://3bmmlmrf.live/
+最新地址：https://3bmmpftn.live/
 
 
 本页每日更新迷妹最新地址
