@@ -1,7 +1,7 @@
 迷妹网免翻墙地址发布页
 
 (2023.2.4)
-最新地址：https://3bmmigyy.life
+最新地址：https://3bmmun6z.life
 
 
 本页每日更新迷妹最新地址
