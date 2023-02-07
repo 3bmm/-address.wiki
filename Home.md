@@ -1,7 +1,7 @@
 迷妹网免翻墙地址发布页
 
 (2023.2.7)
-最新地址：https://3bmmhpto.life
+最新地址：https://3bmmtvrp.life
 
 
 本页每日更新迷妹最新地址
