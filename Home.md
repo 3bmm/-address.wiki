@@ -8,6 +8,6 @@
 ***
 ### 👉 安卓防劫教程：[https://sfkai.com/#android-mobile](https://sfkai.com/#android-mobile)
 ***
-### 👉【邮箱联系方式】：0dmm.com@gmail.com （以上地址无法访问请发送任意内容获取最新地址）
+### 👉【邮箱联系方式】：0dmm.com@gmail.com（以上地址无法访问请发送任意内容获取最新地址）
 ***
 ### ❤️重要提醒❤️本页每日更新迷妹最新地址❤️避免迷路❤️
