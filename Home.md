@@ -1,12 +1,14 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.5.15】 最新地址：[https://3jcktrq.info](https://3jcktrq.info)
+### 👉【2023.5.15 最新地址】：[https://3jcktrq.info](https://3jcktrq.info)
 ***
-### 👉 最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持：
+### 👉【迷妹网APP下载地址】：[https://3chhdq2.info/app/](https://3chhdq2.info/app/)
 ***
-### 👉 苹果防劫教程：[https://sfkai.com/#ios-mobile](https://sfkai.com/#ios-mobile)
+### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
-### 👉 安卓防劫教程：[https://sfkai.com/#android-mobile](https://sfkai.com/#android-mobile)
+### 👉【苹果防劫教程】：[https://sfkai.com/#ios-mobile](https://sfkai.com/#ios-mobile)
+***
+### 👉【安卓防劫教程】：[https://sfkai.com/#android-mobile](https://sfkai.com/#android-mobile)
 ***
 ### 👉【邮箱联系方式】：0dmm.com@gmail.com（以上地址无法访问请发送任意内容获取最新地址）
 ***
