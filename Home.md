@@ -1,6 +1,6 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.5.17 最新地址】：[https://sj55wwu.info](https://sj55wwu.info)
+### 👉【2023.5.18 最新地址】：[https://sj55wwu.info](https://sj55wwu.info)
 ***
 ### 👉【迷妹网APP下载地址】：[https://sj55wwu.info/app/](https://sj55wwu.info/app/)
 ***
