@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.5.19 最新地址】：[https://kigrgub.info](https://kigrgub.info)
+### 👉【2023.5.20 最新地址】：[https://jq634ax.info](https://jq634ax.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://kigrgub.info/app/](https://kigrgub.info/app/)
+### 👉【迷妹网APP下载地址】：[https://jq634ax.info/app/](https://jq634ax.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
