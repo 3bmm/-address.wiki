@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.5.23 最新地址】：[https://ykv6rsk.info](https://ykv6rsk.info)
+### 👉【2023.5.24 最新地址】：[https://axri4gr.info](https://axri4gr.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ykv6rsk.info/app/](https://ykv6rsk.info/app/)
+### 👉【迷妹网APP下载地址】：[https://axri4gr.info/app/](https://axri4gr.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
