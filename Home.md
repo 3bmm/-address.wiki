@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.5.24 最新地址】：[https://axri4gr.info](https://axri4gr.info)
+### 👉【2023.5.25 最新地址】：[https://hwcz2zu.info](https://hwcz2zu.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://axri4gr.info/app/](https://axri4gr.info/app/)
+### 👉【迷妹网APP下载地址】：[https://hwcz2zu.info/app/](https://hwcz2zu.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
