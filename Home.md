@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.5.25 最新地址】：[https://hwcz2zu.info](https://hwcz2zu.info)
+### 👉【2023.5.26 最新地址】：[https://i6hctql.info](https://i6hctql.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://hwcz2zu.info/app/](https://hwcz2zu.info/app/)
+### 👉【迷妹网APP下载地址】：[https://i6hctql.info/app/](https://i6hctql.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
