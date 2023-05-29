@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.5.28 最新地址】：[https://3o5p7cg.info](https://3o5p7cg.info)
+### 👉【2023.5.29 最新地址】：[https://93ktm6c.info](https://93ktm6c.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://3o5p7cg.info/app/](https://3o5p7cg.info/app/)
+### 👉【迷妹网APP下载地址】：[https://93ktm6c.info/app/](https://93ktm6c.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
