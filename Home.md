@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.5.30 最新地址】：[https://urytsft.info](https://urytsft.info)
+### 👉【2023.5.31 最新地址】：[https://s4zy5yl.info](https://s4zy5yl.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://urytsft.info/app/](https://urytsft.info/app/)
+### 👉【迷妹网APP下载地址】：[https://s4zy5yl.info/app/](https://s4zy5yl.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
