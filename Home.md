@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.1 最新地址】：[https://iyvymdr.info](https://iyvymdr.info)
+### 👉【2023.6.2 最新地址】：[https://9prq8lc.info](https://9prq8lc.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://iyvymdr.info/app/](https://iyvymdr.info/app/)
+### 👉【迷妹网APP下载地址】：[https://9prq8lc.info/app/](https://9prq8lc.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
