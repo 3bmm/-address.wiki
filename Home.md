@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.3 最新地址】：[https://hbswtd2.info](https://hbswtd2.info)
+### 👉【2023.6.4 最新地址】：[https://6tjy228.info](https://6tjy228.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://hbswtd2.info/app/](https://hbswtd2.info/app/)
+### 👉【迷妹网APP下载地址】：[https://6tjy228.info/app/](https://6tjy228.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
