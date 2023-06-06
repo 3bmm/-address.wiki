@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.5 最新地址】：[https://ctxti4p.info](https://ctxti4p.info)
+### 👉【2023.6.6 最新地址】：[https://fj3nkcg.info](https://fj3nkcg.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ctxti4p.info/app/](https://ctxti4p.info/app/)
+### 👉【迷妹网APP下载地址】：[https://fj3nkcg.info/app/](https://fj3nkcg.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
