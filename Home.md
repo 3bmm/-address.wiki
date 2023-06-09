@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.8 最新地址】：[https://neuwdpj.info](https://neuwdpj.info)
+### 👉【2023.6.9 最新地址】：[https://wbhiz2m.info](https://wbhiz2m.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://neuwdpj.info/app/](https://neuwdpj.info/app/)
+### 👉【迷妹网APP下载地址】：[https://wbhiz2m.info/app/](https://wbhiz2m.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
