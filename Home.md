@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.9 最新地址】：[https://wbhiz2m.info](https://wbhiz2m.info)
+### 👉【2023.6.10 最新地址】：[https://n7b29or.info](https://n7b29or.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://wbhiz2m.info/app/](https://wbhiz2m.info/app/)
+### 👉【迷妹网APP下载地址】：[https://n7b29or.info/app/](https://n7b29or.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
