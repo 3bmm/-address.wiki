@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.11 最新地址】：[https://qbsq1we.info](https://qbsq1we.info)
+### 👉【2023.6.12 最新地址】：[https://ammfbhq.info](https://ammfbhq.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://qbsq1we.info/app/](https://qbsq1we.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ammfbhq.info/app/](https://ammfbhq.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
