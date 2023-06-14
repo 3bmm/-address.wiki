@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.13 最新地址】：[https://9bhni8l.info](https://9bhni8l.info)
+### 👉【2023.6.14 最新地址】：[https://iz6epre.info](https://iz6epre.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://9bhni8l.info/app/](https://9bhni8l.info/app/)
+### 👉【迷妹网APP下载地址】：[https://iz6epre.info/app/](https://iz6epre.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
