@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.15 最新地址】：[https://sibrxqe.info](https://sibrxqe.info)
+### 👉【2023.6.16 最新地址】：[https://tv82342.info](https://tv82342.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://sibrxqe.info/app/](https://sibrxqe.info/app/)
+### 👉【迷妹网APP下载地址】：[https://tv82342.info/app/](https://tv82342.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
