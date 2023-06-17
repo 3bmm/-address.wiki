@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.16 最新地址】：[https://tv82342.info](https://tv82342.info)
+### 👉【2023.6.17 最新地址】：[https://8ougljt.info](https://8ougljt.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://tv82342.info/app/](https://tv82342.info/app/)
+### 👉【迷妹网APP下载地址】：[https://8ougljt.info/app/](https://8ougljt.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
