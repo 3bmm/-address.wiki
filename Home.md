@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.22 最新地址】：[https://nhcos71.info](https://nhcos71.info)
+### 👉【2023.6.23 最新地址】：[https://kt7flxn.info](https://kt7flxn.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://nhcos71.info/app/](https://nhcos71.info/app/)
+### 👉【迷妹网APP下载地址】：[https://kt7flxn.info/app/](https://kt7flxn.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
