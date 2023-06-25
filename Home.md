@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.24 最新地址】：[https://habyypd.info](https://habyypd.info)
+### 👉【2023.6.25 最新地址】：[https://imobn67.info](https://imobn67.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://habyypd.info/app/](https://habyypd.info/app/)
+### 👉【迷妹网APP下载地址】：[https://imobn67.info/app/](https://imobn67.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
