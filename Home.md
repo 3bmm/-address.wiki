@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.25 最新地址】：[https://imobn67.info](https://imobn67.info)
+### 👉【2023.6.25 最新地址】：[https://bn82vq4.info](https://bn82vq4.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://imobn67.info/app/](https://imobn67.info/app/)
+### 👉【迷妹网APP下载地址】：[https://bn82vq4.info/app/](https://bn82vq4.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
