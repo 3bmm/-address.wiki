@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.26 最新地址】：[https://p53ano5.info](https://p53ano5.info)
+### 👉【2023.6.27 最新地址】：[https://hg4nwjq.info](https://hg4nwjq.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://p53ano5.info/app/](https://p53ano5.info/app/)
+### 👉【迷妹网APP下载地址】：[https://hg4nwjq.info/app/](https://hg4nwjq.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
