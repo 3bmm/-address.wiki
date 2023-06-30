@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.6.29 最新地址】：[https://lb2yyxq.info](https://lb2yyxq.info)
+### 👉【2023.6.30 最新地址】：[https://4sl2ouk.info](https://4sl2ouk.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://lb2yyxq.info/app/](https://lb2yyxq.info/app/)
+### 👉【迷妹网APP下载地址】：[https://4sl2ouk.info/app/](https://4sl2ouk.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
