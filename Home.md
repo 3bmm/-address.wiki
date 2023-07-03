@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.7.2 最新地址】：[https://niqp28d.info](https://niqp28d.info)
+### 👉【2023.7.3 最新地址】：[https://iajrpr7.info](https://iajrpr7.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://niqp28d.info/app/](https://niqp28d.info/app/)
+### 👉【迷妹网APP下载地址】：[https://iajrpr7.info/app/](https://iajrpr7.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
