@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.7.4 最新地址】：[https://jqoqfx2.info](https://jqoqfx2.info)
+### 👉【2023.7.5 最新地址】：[https://xz1v6gl.info](https://xz1v6gl.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://jqoqfx2.info/app/](https://jqoqfx2.info/app/)
+### 👉【迷妹网APP下载地址】：[https://xz1v6gl.info/app/](https://xz1v6gl.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
