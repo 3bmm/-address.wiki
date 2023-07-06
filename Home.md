@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.7.5 最新地址】：[https://xz1v6gl.info](https://xz1v6gl.info)
+### 👉【2023.7.6 最新地址】：[https://duix2kr.info](https://duix2kr.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://xz1v6gl.info/app/](https://xz1v6gl.info/app/)
+### 👉【迷妹网APP下载地址】：[https://duix2kr.info/app/](https://duix2kr.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
