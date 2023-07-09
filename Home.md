@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.7.8 最新地址】：[https://srghg5l.info](https://srghg5l.info)
+### 👉【2023.7.9 最新地址】：[https://rbr2t8r.info](https://rbr2t8r.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://srghg5l.info/app/](https://srghg5l.info/app/)
+### 👉【迷妹网APP下载地址】：[https://rbr2t8r.info/app/](https://rbr2t8r.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
