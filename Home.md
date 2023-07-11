@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.7.10 最新地址】：[https://ylwl9lh.info](https://ylwl9lh.info)
+### 👉【2023.7.11 最新地址】：[https://3g7jmkg.info](https://3g7jmkg.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ylwl9lh.info/app/](https://ylwl9lh.info/app/)
+### 👉【迷妹网APP下载地址】：[https://3g7jmkg.info/app/](https://3g7jmkg.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
