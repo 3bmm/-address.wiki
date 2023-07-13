@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.7.12 最新地址】：[https://dkrrs6r.info](https://dkrrs6r.info)
+### 👉【2023.7.13 最新地址】：[https://dj6vmr6.info](https://dj6vmr6.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://dkrrs6r.info/app/](https://dkrrs6r.info/app/)
+### 👉【迷妹网APP下载地址】：[https://dj6vmr6.info/app/](https://dj6vmr6.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
