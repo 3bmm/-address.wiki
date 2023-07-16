@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.7.15 最新地址】：[https://btqxemb.info](https://btqxemb.info)
+### 👉【2023.7.16 最新地址】：[https://5qnpty6.info](https://5qnpty6.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://btqxemb.info/app/](https://btqxemb.info/app/)
+### 👉【迷妹网APP下载地址】：[https://5qnpty6.info/app/](https://5qnpty6.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
