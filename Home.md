@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.7.18 最新地址】：[https://qay82f9.info](https://qay82f9.info)
+### 👉【2023.7.19 最新地址】：[https://a6y96ka.info](https://a6y96ka.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://qay82f9.info/app/](https://qay82f9.info/app/)
+### 👉【迷妹网APP下载地址】：[https://a6y96ka.info/app/](https://a6y96ka.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
