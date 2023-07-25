@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.7.24 最新地址】：[https://mkvgrsx.info](https://mkvgrsx.info)
+### 👉【2023.7.25 最新地址】：[https://wxjv1z1.info](https://wxjv1z1.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://mkvgrsx.info/app/](https://mkvgrsx.info/app/)
+### 👉【迷妹网APP下载地址】：[https://wxjv1z1.info/app/](https://wxjv1z1.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
