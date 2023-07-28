@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.7.27 最新地址】：[https://jgmjpvh.info](https://jgmjpvh.info)
+### 👉【2023.7.28 最新地址】：[https://2bae5ks.info](https://2bae5ks.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://jgmjpvh.info/app/](https://jgmjpvh.info/app/)
+### 👉【迷妹网APP下载地址】：[https://2bae5ks.info/app/](https://2bae5ks.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
