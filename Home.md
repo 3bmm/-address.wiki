@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.1 最新地址】：[https://kwwa6wy.info](https://kwwa6wy.info)
+### 👉【2023.8.2 最新地址】：[https://85h7osv.info](https://85h7osv.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://kwwa6wy.info/app/](https://kwwa6wy.info/app/)
+### 👉【迷妹网APP下载地址】：[https://85h7osv.info/app/](https://85h7osv.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
