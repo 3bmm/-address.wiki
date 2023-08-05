@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.4 最新地址】：[https://raii2b4.info](https://raii2b4.info)
+### 👉【2023.8.5 最新地址】：[https://qo9i7ds.info](https://qo9i7ds.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://raii2b4.info/app/](https://raii2b4.info/app/)
+### 👉【迷妹网APP下载地址】：[https://qo9i7ds.info/app/](https://qo9i7ds.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
