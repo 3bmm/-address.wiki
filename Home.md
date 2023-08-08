@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.7 最新地址】：[https://fpvwifz.info](https://fpvwifz.info)
+### 👉【2023.8.8 最新地址】：[https://ezranq3.info](https://ezranq3.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://fpvwifz.info/app/](https://fpvwifz.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ezranq3.info/app/](https://ezranq3.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
