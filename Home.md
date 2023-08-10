@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.9 最新地址】：[https://rt5pu58.info](https://rt5pu58.info)
+### 👉【2023.8.10 最新地址】：[https://4s6hws4.info](https://4s6hws4.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://rt5pu58.info/app/](https://rt5pu58.info/app/)
+### 👉【迷妹网APP下载地址】：[https://4s6hws4.info/app/](https://4s6hws4.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
