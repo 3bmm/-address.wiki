@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.15 最新地址】：[https://wwnjwxf.info](https://wwnjwxf.info)
+### 👉【2023.8.16 最新地址】：[https://lewhxj9.info](https://lewhxj9.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://wwnjwxf.info/app/](https://wwnjwxf.info/app/)
+### 👉【迷妹网APP下载地址】：[https://lewhxj9.info/app/](https://lewhxj9.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
