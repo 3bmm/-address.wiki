@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.17 最新地址】：[https://vhtarsc.info](https://vhtarsc.info)
+### 👉【2023.8.18 最新地址】：[https://sviwseb.info](https://sviwseb.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://vhtarsc.info/app/](https://vhtarsc.info/app/)
+### 👉【迷妹网APP下载地址】：[https://sviwseb.info/app/](https://sviwseb.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
