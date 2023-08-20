@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.19 最新地址】：[https://ali9pbd.info](https://ali9pbd.info)
+### 👉【2023.8.20 最新地址】：[https://x9y2kjz.info](https://x9y2kjz.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ali9pbd.info/app/](https://ali9pbd.info/app/)
+### 👉【迷妹网APP下载地址】：[https://x9y2kjz.info/app/](https://x9y2kjz.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
