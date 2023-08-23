@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.22 最新地址】：[https://8mu2pi6.info](https://8mu2pi6.info)
+### 👉【2023.8.23 最新地址】：[https://wf6co8q.info](https://wf6co8q.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://8mu2pi6.info/app/](https://8mu2pi6.info/app/)
+### 👉【迷妹网APP下载地址】：[https://wf6co8q.info/app/](https://wf6co8q.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
