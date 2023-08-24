@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.23 最新地址】：[https://wf6co8q.info](https://wf6co8q.info)
+### 👉【2023.8.24 最新地址】：[https://3aeiwj1.info](https://3aeiwj1.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://wf6co8q.info/app/](https://wf6co8q.info/app/)
+### 👉【迷妹网APP下载地址】：[https://3aeiwj1.info/app/](https://3aeiwj1.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
