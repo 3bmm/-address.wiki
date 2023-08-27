@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.26 最新地址】：[https://9aspkxm.info](https://9aspkxm.info)
+### 👉【2023.8.27 最新地址】：[https://ujj92fr.info](https://ujj92fr.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://9aspkxm.info/app/](https://9aspkxm.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ujj92fr.info/app/](https://ujj92fr.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
