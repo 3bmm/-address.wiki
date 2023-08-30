@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.29 最新地址】：[https://fkdus53.info](https://fkdus53.info)
+### 👉【2023.8.30 最新地址】：[https://vlfvsqx.info](https://vlfvsqx.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://fkdus53.info/app/](https://fkdus53.info/app/)
+### 👉【迷妹网APP下载地址】：[https://vlfvsqx.info/app/](https://vlfvsqx.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
