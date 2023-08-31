@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.8.30 最新地址】：[https://vlfvsqx.info](https://vlfvsqx.info)
+### 👉【2023.8.31 最新地址】：[https://rqbdnsj.info](https://rqbdnsj.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://vlfvsqx.info/app/](https://vlfvsqx.info/app/)
+### 👉【迷妹网APP下载地址】：[https://rqbdnsj.info/app/](https://rqbdnsj.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
