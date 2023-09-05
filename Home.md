@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.9.4 最新地址】：[https://mavrgt7.info](https://mavrgt7.info)
+### 👉【2023.9.5 最新地址】：[https://aeikfg5.info](https://aeikfg5.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://mavrgt7.info/app/](https://mavrgt7.info/app/)
+### 👉【迷妹网APP下载地址】：[https://aeikfg5.info/app/](https://aeikfg5.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
