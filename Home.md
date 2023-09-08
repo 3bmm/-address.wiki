@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.9.7 最新地址】：[https://jm9l67s.info](https://jm9l67s.info)
+### 👉【2023.9.8 最新地址】：[https://txbg7ag.info](https://txbg7ag.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://jm9l67s.info/app/](https://jm9l67s.info/app/)
+### 👉【迷妹网APP下载地址】：[https://txbg7ag.info/app/](https://txbg7ag.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
