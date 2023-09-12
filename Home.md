@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.9.11 最新地址】：[https://cs7xus9.info](https://cs7xus9.info)
+### 👉【2023.9.12 最新地址】：[https://jxuudsb.info](https://jxuudsb.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://cs7xus9.info/app/](https://cs7xus9.info/app/)
+### 👉【迷妹网APP下载地址】：[https://jxuudsb.info/app/](https://jxuudsb.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
