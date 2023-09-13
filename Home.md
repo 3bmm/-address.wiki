@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.9.12 最新地址】：[https://jxuudsb.info](https://jxuudsb.info)
+### 👉【2023.9.13 最新地址】：[https://wmhf72f.info](https://wmhf72f.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://jxuudsb.info/app/](https://jxuudsb.info/app/)
+### 👉【迷妹网APP下载地址】：[https://wmhf72f.info/app/](https://wmhf72f.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
