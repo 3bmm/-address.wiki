@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.9.18 最新地址】：[https://nks3k97.info](https://nks3k97.info)
+### 👉【2023.9.19 最新地址】：[https://szwxja7.info](https://szwxja7.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://nks3k97.info/app/](https://nks3k97.info/app/)
+### 👉【迷妹网APP下载地址】：[https://szwxja7.info/app/](https://szwxja7.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
