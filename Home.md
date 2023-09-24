@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.9.23 最新地址】：[https://wnolsfl.info](https://wnolsfl.info)
+### 👉【2023.9.24 最新地址】：[https://x4bmnxq.info](https://x4bmnxq.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://wnolsfl.info/app/](https://wnolsfl.info/app/)
+### 👉【迷妹网APP下载地址】：[https://x4bmnxq.info/app/](https://x4bmnxq.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
