@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.9.25 最新地址】：[https://xg7cg15.info](https://xg7cg15.info)
+### 👉【2023.9.26 最新地址】：[https://wmrdnr7.info](https://wmrdnr7.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://xg7cg15.info/app/](https://xg7cg15.info/app/)
+### 👉【迷妹网APP下载地址】：[https://wmrdnr7.info/app/](https://wmrdnr7.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
