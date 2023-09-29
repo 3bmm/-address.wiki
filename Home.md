@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.9.28 最新地址】：[https://c6ouzhi.info](https://c6ouzhi.info)
+### 👉【2023.9.29 最新地址】：[https://k5cyyov.info](https://k5cyyov.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://c6ouzhi.info/app/](https://c6ouzhi.info/app/)
+### 👉【迷妹网APP下载地址】：[https://k5cyyov.info/app/](https://k5cyyov.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
