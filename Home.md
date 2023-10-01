@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.9.30 最新地址】：[https://d612x8p.info](https://d612x8p.info)
+### 👉【2023.10.1 最新地址】：[https://kc3f3av.info](https://kc3f3av.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://d612x8p.info/app/](https://d612x8p.info/app/)
+### 👉【迷妹网APP下载地址】：[https://kc3f3av.info/app/](https://kc3f3av.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
