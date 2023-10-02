@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.10.1 最新地址】：[https://kc3f3av.info](https://kc3f3av.info)
+### 👉【2023.10.2 最新地址】：[https://yensne6.info](https://yensne6.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://kc3f3av.info/app/](https://kc3f3av.info/app/)
+### 👉【迷妹网APP下载地址】：[https://yensne6.info/app/](https://yensne6.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
