@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.10.3 最新地址】：[https://rdx85u7.info](https://rdx85u7.info)
+### 👉【2023.10.4 最新地址】：[https://4xdscly.info](https://4xdscly.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://rdx85u7.info/app/](https://rdx85u7.info/app/)
+### 👉【迷妹网APP下载地址】：[https://4xdscly.info/app/](https://4xdscly.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
