@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.10.9 最新地址】：[https://srhz52n.info](https://srhz52n.info)
+### 👉【2023.10.10 最新地址】：[https://fkkkvyx.info](https://fkkkvyx.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://srhz52n.info/app/](https://srhz52n.info/app/)
+### 👉【迷妹网APP下载地址】：[https://fkkkvyx.info/app/](https://fkkkvyx.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
