@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.10.10 最新地址】：[https://fkkkvyx.info](https://fkkkvyx.info)
+### 👉【2023.10.11 最新地址】：[https://y575kmp.info](https://y575kmp.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://fkkkvyx.info/app/](https://fkkkvyx.info/app/)
+### 👉【迷妹网APP下载地址】：[https://y575kmp.info/app/](https://y575kmp.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
