@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.10.13 最新地址】：[https://3qf7zf3.info](https://3qf7zf3.info)
+### 👉【2023.10.14 最新地址】：[https://8b8hw2v.info](https://8b8hw2v.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://3qf7zf3.info/app/](https://3qf7zf3.info/app/)
+### 👉【迷妹网APP下载地址】：[https://8b8hw2v.info/app/](https://8b8hw2v.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
