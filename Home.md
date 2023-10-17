@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.10.16 最新地址】：[https://w8d1hst.info](https://w8d1hst.info)
+### 👉【2023.10.17 最新地址】：[https://vjzzkb6.info](https://vjzzkb6.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://w8d1hst.info/app/](https://w8d1hst.info/app/)
+### 👉【迷妹网APP下载地址】：[https://vjzzkb6.info/app/](https://vjzzkb6.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
