@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.10.26 最新地址】：[https://2o3jygn.info](https://2o3jygn.info)
+### 👉【2023.10.27 最新地址】：[https://2xif43o.info](https://2xif43o.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://2o3jygn.info/app/](https://2o3jygn.info/app/)
+### 👉【迷妹网APP下载地址】：[https://2xif43o.info/app/](https://2xif43o.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
