@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.10.29 最新地址】：[https://58xg17t.info](https://58xg17t.info)
+### 👉【2023.10.30 最新地址】：[https://5bg9v86.info](https://5bg9v86.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://58xg17t.info/app/](https://58xg17t.info/app/)
+### 👉【迷妹网APP下载地址】：[https://5bg9v86.info/app/](https://5bg9v86.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
