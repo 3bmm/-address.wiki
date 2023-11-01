@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.10.31 最新地址】：[https://5zkumjr.info](https://5zkumjr.info)
+### 👉【2023.11.1 最新地址】：[https://6j88aw8.info](https://6j88aw8.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://5zkumjr.info/app/](https://5zkumjr.info/app/)
+### 👉【迷妹网APP下载地址】：[https://6j88aw8.info/app/](https://6j88aw8.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
