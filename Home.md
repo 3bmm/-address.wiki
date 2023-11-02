@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.11.1 最新地址】：[https://6j88aw8.info](https://6j88aw8.info)
+### 👉【2023.11.2 最新地址】：[https://6mraoap.info](https://6mraoap.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://6j88aw8.info/app/](https://6j88aw8.info/app/)
+### 👉【迷妹网APP下载地址】：[https://6mraoap.info/app/](https://6mraoap.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
