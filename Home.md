@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.11.2 最新地址】：[https://6mraoap.info](https://6mraoap.info)
+### 👉【2023.11.3 最新地址】：[https://6rmjksd.info](https://6rmjksd.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://6mraoap.info/app/](https://6mraoap.info/app/)
+### 👉【迷妹网APP下载地址】：[https://6rmjksd.info/app/](https://6rmjksd.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
