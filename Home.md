@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.11.5 最新地址】：[https://747uzfi.info](https://747uzfi.info)
+### 👉【2023.11.6 最新地址】：[https://7i2ib3y.info](https://7i2ib3y.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://747uzfi.info/app/](https://747uzfi.info/app/)
+### 👉【迷妹网APP下载地址】：[https://7i2ib3y.info/app/](https://7i2ib3y.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
