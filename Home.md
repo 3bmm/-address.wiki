@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.11.10 最新地址】：[https://9b9xvwg.info](https://9b9xvwg.info)
+### 👉【2023.11.11 最新地址】：[https://14kdgt6.info](https://14kdgt6.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://9b9xvwg.info/app/](https://9b9xvwg.info/app/)
+### 👉【迷妹网APP下载地址】：[https://14kdgt6.info/app/](https://14kdgt6.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
