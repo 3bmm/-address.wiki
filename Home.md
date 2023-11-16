@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.11.15 最新地址】：[https://2i4jqyc.info](https://2i4jqyc.info)
+### 👉【2023.11.16 最新地址】：[https://2jl9knp.info](https://2jl9knp.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://2i4jqyc.info/app/](https://2i4jqyc.info/app/)
+### 👉【迷妹网APP下载地址】：[https://2jl9knp.info/app/](https://2jl9knp.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
