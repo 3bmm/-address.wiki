@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.11.17 最新地址】：[https://2wjy6em.info](https://2wjy6em.info)
+### 👉【2023.11.18 最新地址】：[https://39qw7qq.info](https://39qw7qq.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://2wjy6em.info/app/](https://2wjy6em.info/app/)
+### 👉【迷妹网APP下载地址】：[https://39qw7qq.info/app/](https://39qw7qq.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
