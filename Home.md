@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.11.27 最新地址】：[https://7ctafkm.info](https://7ctafkm.info)
+### 👉【2023.11.28 最新地址】：[https://82aad1v.info](https://82aad1v.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://7ctafkm.info/app/](https://7ctafkm.info/app/)
+### 👉【迷妹网APP下载地址】：[https://82aad1v.info/app/](https://82aad1v.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
