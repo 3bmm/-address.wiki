@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.11.29 最新地址】：[https://rxvbfv9.info](https://rxvbfv9.info)
+### 👉【2023.11.29 最新地址】：[https://2c44m3z.info](https://2c44m3z.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://rxvbfv9.info/app/](https://rxvbfv9.info/app/)
+### 👉【迷妹网APP下载地址】：[https://2c44m3z.info/app/](https://2c44m3z.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
