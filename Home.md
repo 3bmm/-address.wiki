@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.11.29 最新地址】：[https://2c44m3z.info](https://2c44m3z.info)
+### 👉【2023.11.30 最新地址】：[https://2i7xs4h.info](https://2i7xs4h.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://2c44m3z.info/app/](https://2c44m3z.info/app/)
+### 👉【迷妹网APP下载地址】：[https://2i7xs4h.info/app/](https://2i7xs4h.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
