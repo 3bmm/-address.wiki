@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.12.2 最新地址】：[https://3fjvplv.info](https://3fjvplv.info)
+### 👉【2023.12.3 最新地址】：[https://3gc3f7k.info](https://3gc3f7k.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://3fjvplv.info/app/](https://3fjvplv.info/app/)
+### 👉【迷妹网APP下载地址】：[https://3gc3f7k.info/app/](https://3gc3f7k.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
