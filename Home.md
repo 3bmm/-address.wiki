@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.12.8 最新地址】：[https://4sxubx2.info](https://4sxubx2.info)
+### 👉【2023.12.9 最新地址】：[https://53ohxd9.info](https://53ohxd9.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://4sxubx2.info/app/](https://4sxubx2.info/app/)
+### 👉【迷妹网APP下载地址】：[https://53ohxd9.info/app/](https://53ohxd9.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
