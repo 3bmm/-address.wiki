@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.12.16 最新地址】：[https://6xzgrkh.info](https://6xzgrkh.info)
+### 👉【2023.12.17 最新地址】：[https://71nn4gz.info](https://71nn4gz.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://6xzgrkh.info/app/](https://6xzgrkh.info/app/)
+### 👉【迷妹网APP下载地址】：[https://71nn4gz.info/app/](https://71nn4gz.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
