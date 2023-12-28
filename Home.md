@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.12.27 最新地址】：[https://comswzb.info](https://comswzb.info)
+### 👉【2023.12.28 最新地址】：[https://cqsclvk.info](https://cqsclvk.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://comswzb.info/app/](https://comswzb.info/app/)
+### 👉【迷妹网APP下载地址】：[https://cqsclvk.info/app/](https://cqsclvk.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
