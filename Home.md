@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.12.29 最新地址】：[https://cszwaxe.info](https://cszwaxe.info)
+### 👉【2023.12.30 最新地址】：[https://ctvmibk.info](https://ctvmibk.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://cszwaxe.info/app/](https://cszwaxe.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ctvmibk.info/app/](https://ctvmibk.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
