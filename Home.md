@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2023.12.31 最新地址】：[https://cujpbys.info](https://cujpbys.info)
+### 👉【2024.1.1 最新地址】：[https://cvqhpmz.info](https://cvqhpmz.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://cujpbys.info/app/](https://cujpbys.info/app/)
+### 👉【迷妹网APP下载地址】：[https://cvqhpmz.info/app/](https://cvqhpmz.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
