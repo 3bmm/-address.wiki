@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.1.18 最新地址】：[https://dauluqb.info](https://dauluqb.info)
+### 👉【2024.1.19 最新地址】：[https://defenzz.info](https://defenzz.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://dauluqb.info/app/](https://dauluqb.info/app/)
+### 👉【迷妹网APP下载地址】：[https://defenzz.info/app/](https://defenzz.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
