@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.2.4 最新地址】：[https://dfhzifz.info](https://dfhzifz.info)
+### 👉【2024.2.5 最新地址】：[https://dzqrmrs.info](https://dzqrmrs.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://dfhzifz.info/app/](https://dfhzifz.info/app/)
+### 👉【迷妹网APP下载地址】：[https://dzqrmrs.info/app/](https://dzqrmrs.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
