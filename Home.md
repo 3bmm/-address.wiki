@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.2.7 最新地址】：[https://eherluw.info](https://eherluw.info)
+### 👉【2024.2.8 最新地址】：[https://emgxhzq.info](https://emgxhzq.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://eherluw.info/app/](https://eherluw.info/app/)
+### 👉【迷妹网APP下载地址】：[https://emgxhzq.info/app/](https://emgxhzq.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
