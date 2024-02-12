@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.2.11 最新地址】：[https://euldeeu.info](https://euldeeu.info)
+### 👉【2024.2.12 最新地址】：[https://ewctbnv.info](https://ewctbnv.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://euldeeu.info/app/](https://euldeeu.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ewctbnv.info/app/](https://ewctbnv.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
