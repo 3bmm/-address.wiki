@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.2.13 最新地址】：[https://exgxysk.info](https://exgxysk.info)
+### 👉【2024.2.14 最新地址】：[https://fdigpec.info](https://fdigpec.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://exgxysk.info/app/](https://exgxysk.info/app/)
+### 👉【迷妹网APP下载地址】：[https://fdigpec.info/app/](https://fdigpec.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
