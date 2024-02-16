@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.2.15 最新地址】：[https://xkgrdox.info](https://xkgrdox.info)
+### 👉【2024.2.16 最新地址】：[https://adomjfh.info](https://adomjfh.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://xkgrdox.info/app/](https://xkgrdox.info/app/)
+### 👉【迷妹网APP下载地址】：[https://adomjfh.info/app/](https://adomjfh.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
