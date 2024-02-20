@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.2.19 最新地址】：[https://akwwnfn.info](https://akwwnfn.info)
+### 👉【2024.2.20 最新地址】：[https://avlkevf.info](https://avlkevf.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://akwwnfn.info/app/](https://akwwnfn.info/app/)
+### 👉【迷妹网APP下载地址】：[https://avlkevf.info/app/](https://avlkevf.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
