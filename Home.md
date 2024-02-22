@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.2.21 最新地址】：[https://bhpthbj.info](https://bhpthbj.info)
+### 👉【2024.2.22 最新地址】：[https://bjqtaxy.info](https://bjqtaxy.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://bhpthbj.info/app/](https://bhpthbj.info/app/)
+### 👉【迷妹网APP下载地址】：[https://bjqtaxy.info/app/](https://bjqtaxy.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
