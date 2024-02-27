@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.2.26 最新地址】：[https://cbqcaam.info](https://cbqcaam.info)
+### 👉【2024.2.27 最新地址】：[https://celfukq.info](https://celfukq.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://cbqcaam.info/app/](https://cbqcaam.info/app/)
+### 👉【迷妹网APP下载地址】：[https://celfukq.info/app/](https://celfukq.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
