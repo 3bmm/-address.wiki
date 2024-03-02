@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.3.1 最新地址】：[https://ehousat.info](https://ehousat.info)
+### 👉【2024.3.2 最新地址】：[https://eloilkg.info](https://eloilkg.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ehousat.info/app/](https://ehousat.info/app/)
+### 👉【迷妹网APP下载地址】：[https://eloilkg.info/app/](https://eloilkg.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
