@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.3.8 最新地址】：[https://idmczkf.info](https://idmczkf.info)
+### 👉【2024.3.9 最新地址】：[https://vwzyzfc.info](https://vwzyzfc.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://idmczkf.info/app/](https://idmczkf.info/app/)
+### 👉【迷妹网APP下载地址】：[https://vwzyzfc.info/app/](https://vwzyzfc.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
