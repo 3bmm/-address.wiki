@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.3.9 最新地址】：[https://vwzyzfc.info](https://vwzyzfc.info)
+### 👉【2024.3.10 最新地址】：[https://zaoywwv.info](https://zaoywwv.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://vwzyzfc.info/app/](https://vwzyzfc.info/app/)
+### 👉【迷妹网APP下载地址】：[https://zaoywwv.info/app/](https://zaoywwv.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
