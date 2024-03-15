@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.3.14 最新地址】：[https://qjhxtna.info](https://qjhxtna.info)
+### 👉【2024.3.15 最新地址】：[https://piuudnc.info](https://piuudnc.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://qjhxtna.info/app/](https://qjhxtna.info/app/)
+### 👉【迷妹网APP下载地址】：[https://piuudnc.info/app/](https://piuudnc.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
