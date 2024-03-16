@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.3.15 最新地址】：[https://piuudnc.info](https://piuudnc.info)
+### 👉【2024.3.16 最新地址】：[https://tdrctnu.info](https://tdrctnu.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://piuudnc.info/app/](https://piuudnc.info/app/)
+### 👉【迷妹网APP下载地址】：[https://tdrctnu.info/app/](https://tdrctnu.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
