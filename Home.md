@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.3.25 最新地址】：[https://tjozbhm.info](https://tjozbhm.info)
+### 👉【2024.3.26 最新地址】：[https://uvjzqwc.info](https://uvjzqwc.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://tjozbhm.info/app/](https://tjozbhm.info/app/)
+### 👉【迷妹网APP下载地址】：[https://uvjzqwc.info/app/](https://uvjzqwc.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
