@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.3.30 最新地址】：[https://aliorrc.info](https://aliorrc.info)
+### 👉【2024.3.31 最新地址】：[https://rnbsqsr.info](https://rnbsqsr.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://aliorrc.info/app/](https://aliorrc.info/app/)
+### 👉【迷妹网APP下载地址】：[https://rnbsqsr.info/app/](https://rnbsqsr.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
