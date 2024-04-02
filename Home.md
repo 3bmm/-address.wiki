@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.4.1 最新地址】：[https://ryjbxlk.info](https://ryjbxlk.info)
+### 👉【2024.4.2 最新地址】：[https://skfvdmh.info](https://skfvdmh.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ryjbxlk.info/app/](https://ryjbxlk.info/app/)
+### 👉【迷妹网APP下载地址】：[https://skfvdmh.info/app/](https://skfvdmh.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
