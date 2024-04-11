@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.4.10 最新地址】：[https://csstztk.info](https://csstztk.info)
+### 👉【2024.4.11 最新地址】：[https://qpgbwis.info](https://qpgbwis.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://csstztk.info/app/](https://csstztk.info/app/)
+### 👉【迷妹网APP下载地址】：[https://qpgbwis.info/app/](https://qpgbwis.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
