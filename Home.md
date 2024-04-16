@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.4.15 最新地址】：[https://uwwaace.info](https://uwwaace.info)
+### 👉【2024.4.16 最新地址】：[https://nmxafdv.info](https://nmxafdv.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://uwwaace.info/app/](https://uwwaace.info/app/)
+### 👉【迷妹网APP下载地址】：[https://nmxafdv.info/app/](https://nmxafdv.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
