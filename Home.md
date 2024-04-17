@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.4.16 最新地址】：[https://nmxafdv.info](https://nmxafdv.info)
+### 👉【2024.4.17 最新地址】：[https://xochcnw.info](https://xochcnw.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://nmxafdv.info/app/](https://nmxafdv.info/app/)
+### 👉【迷妹网APP下载地址】：[https://xochcnw.info/app/](https://xochcnw.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
