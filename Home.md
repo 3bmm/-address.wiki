@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.4.26 最新地址】：[https://cmsarpw.info](https://cmsarpw.info)
+### 👉【2024.4.27 最新地址】：[https://zxyevye.info](https://zxyevye.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://cmsarpw.info/app/](https://cmsarpw.info/app/)
+### 👉【迷妹网APP下载地址】：[https://zxyevye.info/app/](https://zxyevye.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
