@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.5.1 最新地址】：[https://sgqfwoj.info](https://sgqfwoj.info)
+### 👉【2024.5.2 最新地址】：[https://ozrmkos.info](https://ozrmkos.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://sgqfwoj.info/app/](https://sgqfwoj.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ozrmkos.info/app/](https://ozrmkos.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
