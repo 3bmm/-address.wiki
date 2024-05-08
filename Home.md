@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.5.7 最新地址】：[https://nehgcif.info](https://nehgcif.info)
+### 👉【2024.5.8 最新地址】：[https://lyzqzsc.info](https://lyzqzsc.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://nehgcif.info/app/](https://nehgcif.info/app/)
+### 👉【迷妹网APP下载地址】：[https://lyzqzsc.info/app/](https://lyzqzsc.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
