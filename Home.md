@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.5.9 最新地址】：[https://zidlcxx.info](https://zidlcxx.info)
+### 👉【2024.5.10 最新地址】：[https://weeqrpt.info](https://weeqrpt.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://zidlcxx.info/app/](https://zidlcxx.info/app/)
+### 👉【迷妹网APP下载地址】：[https://weeqrpt.info/app/](https://weeqrpt.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
