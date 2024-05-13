@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.5.12 最新地址】：[https://sqhemqm.info](https://sqhemqm.info)
+### 👉【2024.5.13 最新地址】：[https://tecjppo.info](https://tecjppo.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://sqhemqm.info/app/](https://sqhemqm.info/app/)
+### 👉【迷妹网APP下载地址】：[https://tecjppo.info/app/](https://tecjppo.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
