@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.5.18 最新地址】：[https://uzvihpd.info](https://uzvihpd.info)
+### 👉【2024.5.19 最新地址】：[https://lllnzht.info](https://lllnzht.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://uzvihpd.info/app/](https://uzvihpd.info/app/)
+### 👉【迷妹网APP下载地址】：[https://lllnzht.info/app/](https://lllnzht.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
