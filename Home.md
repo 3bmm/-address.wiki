@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.5.22 最新地址】：[https://jgbsrlo.info](https://jgbsrlo.info)
+### 👉【2024.5.23 最新地址】：[https://qsawlli.info](https://qsawlli.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://jgbsrlo.info/app/](https://jgbsrlo.info/app/)
+### 👉【迷妹网APP下载地址】：[https://qsawlli.info/app/](https://qsawlli.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
