@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.5.24 最新地址】：[https://meemnfj.info](https://meemnfj.info)
+### 👉【2024.5.25 最新地址】：[https://fxmhloe.info](https://fxmhloe.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://meemnfj.info/app/](https://meemnfj.info/app/)
+### 👉【迷妹网APP下载地址】：[https://fxmhloe.info/app/](https://fxmhloe.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
