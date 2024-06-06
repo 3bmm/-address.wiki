@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.6.5 最新地址】：[https://lcmmuek.info](https://lcmmuek.info)
+### 👉【2024.6.6 最新地址】：[https://xdnuzsl.info](https://xdnuzsl.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://lcmmuek.info/app/](https://lcmmuek.info/app/)
+### 👉【迷妹网APP下载地址】：[https://xdnuzsl.info/app/](https://xdnuzsl.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
