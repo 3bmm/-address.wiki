@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.6.9 最新地址】：[https://tkxjiof.life](https://tkxjiof.life)
+### 👉【2024.6.10 最新地址】：[https://acyqrwj.life](https://acyqrwj.life)
 ***
-### 👉【迷妹网APP下载地址】：[https://tkxjiof.life/app/](https://tkxjiof.life/app/)
+### 👉【迷妹网APP下载地址】：[https://acyqrwj.life/app/](https://acyqrwj.life/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
