@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.6.15 最新地址】：[https://dbiuzeh.life](https://dbiuzeh.life)
+### 👉【2024.6.16 最新地址】：[https://lwfoicm.life](https://lwfoicm.life)
 ***
-### 👉【迷妹网APP下载地址】：[https://dbiuzeh.life/app/](https://dbiuzeh.life/app/)
+### 👉【迷妹网APP下载地址】：[https://lwfoicm.life/app/](https://lwfoicm.life/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
