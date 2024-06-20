@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.6.18 最新地址】：[https://xyrhrbb.life](https://xyrhrbb.life)
+### 👉【2024.6.18 最新地址】：[https://nhztzql.life](https://nhztzql.life)
 ***
-### 👉【迷妹网APP下载地址】：[https://xyrhrbb.life/app/](https://xyrhrbb.life/app/)
+### 👉【迷妹网APP下载地址】：[https://nhztzql.life/app/](https://nhztzql.life/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
