@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.6.18 最新地址】：[https://ilrgtwx.life](https://ilrgtwx.life)
+### 👉【2024.6.18 最新地址】：[https://hejccft.life](https://hejccft.life)
 ***
-### 👉【迷妹网APP下载地址】：[https://ilrgtwx.life/app/](https://ilrgtwx.life/app/)
+### 👉【迷妹网APP下载地址】：[https://hejccft.life/app/](https://hejccft.life/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
