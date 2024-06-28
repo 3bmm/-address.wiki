@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.6.18 最新地址】：[https://pfqzjmh.life](https://pfqzjmh.life)
+### 👉【2024.6.18 最新地址】：[https://fhvaytv.life](https://fhvaytv.life)
 ***
-### 👉【迷妹网APP下载地址】：[https://pfqzjmh.life/app/](https://pfqzjmh.life/app/)
+### 👉【迷妹网APP下载地址】：[https://fhvaytv.life/app/](https://fhvaytv.life/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
