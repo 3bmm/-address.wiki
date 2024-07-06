@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.6.18 最新地址】：[https://mpnsrlf.life](https://mpnsrlf.life)
+### 👉【2024.6.18 最新地址】：[https://coiuiqy.life](https://coiuiqy.life)
 ***
-### 👉【迷妹网APP下载地址】：[https://mpnsrlf.life/app/](https://mpnsrlf.life/app/)
+### 👉【迷妹网APP下载地址】：[https://coiuiqy.life/app/](https://coiuiqy.life/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
