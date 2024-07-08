@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.6.18 最新地址】：[https://ssazgju.life](https://ssazgju.life)
+### 👉【2024.6.18 最新地址】：[https://cgabzdn.life](https://cgabzdn.life)
 ***
-### 👉【迷妹网APP下载地址】：[https://ssazgju.life/app/](https://ssazgju.life/app/)
+### 👉【迷妹网APP下载地址】：[https://cgabzdn.life/app/](https://cgabzdn.life/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
