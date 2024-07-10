@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.6.18 最新地址】：[https://hrwnixs.life](https://hrwnixs.life)
+### 👉【2024.6.18 最新地址】：[https://imkcjof.life](https://imkcjof.life)
 ***
-### 👉【迷妹网APP下载地址】：[https://hrwnixs.life/app/](https://hrwnixs.life/app/)
+### 👉【迷妹网APP下载地址】：[https://imkcjof.life/app/](https://imkcjof.life/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
