@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.6.18 最新地址】：[https://qsazgeo.info](https://qsazgeo.info)
+### 👉【2024.6.18 最新地址】：[https://dbecmtr.info](https://dbecmtr.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://cchbjiu.info/app/](https://cchbjiu.info/app/)
+### 👉【迷妹网APP下载地址】：[https://xekvrav.info/app/](https://xekvrav.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
