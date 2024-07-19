@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.6.18 最新地址】：[https://hbtsilb.info](https://hbtsilb.info)
+### 👉【2024.6.18 最新地址】：[https://xygovuj.info](https://xygovuj.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://nbhwvpp.info/app/](https://nbhwvpp.info/app/)
+### 👉【迷妹网APP下载地址】：[https://zitfark.info/app/](https://zitfark.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
