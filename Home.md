@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.7.25 最新地址】：[https://ceepfwf.info](https://ceepfwf.info)
+### 👉【2024.7.26 最新地址】：[https://hhndwcl.info](https://hhndwcl.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ceepfwf.info/app/](https://ceepfwf.info/app/)
+### 👉【迷妹网APP下载地址】：[https://hhndwcl.info/app/](https://hhndwcl.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
