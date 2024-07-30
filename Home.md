@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.7.29 最新地址】：[https://nvmjavz.info](https://nvmjavz.info)
+### 👉【2024.7.30 最新地址】：[https://xwqcqlj.info](https://xwqcqlj.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://nvmjavz.info/app/](https://nvmjavz.info/app/)
+### 👉【迷妹网APP下载地址】：[https://xwqcqlj.info/app/](https://xwqcqlj.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
