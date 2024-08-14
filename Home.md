@@ -1,6 +1,6 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.8.14 最新地址】：[https://flbkefj.info](https://flbkefj.info
+### 👉【2024.8.14 最新地址】：[https://flbkefj.info](https://flbkefj.info)
 ***
 ### 👉【迷妹网APP下载地址】：[https://flbkefj.info/app/](https://flbkefj.info/app/)
 ***
