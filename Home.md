@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.8.17 最新地址】：[https://dlqcvay.info](https://dlqcvay.info)
+### 👉【2024.8.18 最新地址】：[https://tmxnuye.info](https://tmxnuye.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://dlqcvay.info/app/](https://dlqcvay.info/app/)
+### 👉【迷妹网APP下载地址】：[https://tmxnuye.info/app/](https://tmxnuye.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
