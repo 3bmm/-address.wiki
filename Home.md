@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.8.31 最新地址】：[https://ymubsgt.info](https://ymubsgt.info)
+### 👉【2024.9.1 最新地址】：[https://ebrydby.info](https://ebrydby.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ymubsgt.info/app/](https://ymubsgt.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ebrydby.info/app/](https://ebrydby.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
