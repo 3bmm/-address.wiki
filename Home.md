@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.9.3 最新地址】：[https://xypbadi.info](https://xypbadi.info)
+### 👉【2024.9.4 最新地址】：[https://szukkpj.info](https://szukkpj.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://xypbadi.info/app/](https://xypbadi.info/app/)
+### 👉【迷妹网APP下载地址】：[https://szukkpj.info/app/](https://szukkpj.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
