@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.9.10 最新地址】：[https://muakwoc.info](https://muakwoc.info)
+### 👉【2024.9.11 最新地址】：[https://nipujab.info](https://nipujab.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://muakwoc.info/app/](https://muakwoc.info/app/)
+### 👉【迷妹网APP下载地址】：[https://nipujab.info/app/](https://nipujab.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
