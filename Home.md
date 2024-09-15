@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.9.14 最新地址】：[https://nzjkalg.info](https://nzjkalg.info)
+### 👉【2024.9.15 最新地址】：[https://ogfiude.info](https://ogfiude.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://nzjkalg.info/app/](https://nzjkalg.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ogfiude.info/app/](https://ogfiude.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
