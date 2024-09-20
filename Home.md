@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.9.19 最新地址】：[https://ppkvfss.info](https://ppkvfss.info)
+### 👉【2024.9.20 最新地址】：[https://qabulzr.info](https://qabulzr.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ppkvfss.info/app/](https://ppkvfss.info/app/)
+### 👉【迷妹网APP下载地址】：[https://qabulzr.info/app/](https://qabulzr.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
