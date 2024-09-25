@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.9.24 最新地址】：[https://sxhexzu.info](https://sxhexzu.info)
+### 👉【2024.9.25 最新地址】：[https://egrqruc.info](https://egrqruc.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://sxhexzu.info/app/](https://sxhexzu.info/app/)
+### 👉【迷妹网APP下载地址】：[https://egrqruc.info/app/](https://egrqruc.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
