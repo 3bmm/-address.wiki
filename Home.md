@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.9.25 最新地址】：[https://egrqruc.info](https://egrqruc.info)
+### 👉【2024.9.26 最新地址】：[https://yuhhapj.info](https://yuhhapj.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://egrqruc.info/app/](https://egrqruc.info/app/)
+### 👉【迷妹网APP下载地址】：[https://yuhhapj.info/app/](https://yuhhapj.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
