@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.9.26 最新地址】：[https://yuhhapj.info](https://yuhhapj.info)
+### 👉【2024.9.27 最新地址】：[https://gbqmeqh.info](https://gbqmeqh.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://yuhhapj.info/app/](https://yuhhapj.info/app/)
+### 👉【迷妹网APP下载地址】：[https://gbqmeqh.info/app/](https://gbqmeqh.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
