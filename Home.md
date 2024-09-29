@@ -2,7 +2,7 @@
 ***
 ### 👉【2024.9.29 最新地址】：[https://ytbpmad.info](https://ytbpmad.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ytbpmad.info/app/](https://ytbpmad.info/app/)
+### 👉【迷妹网APP下载地址】：[https://gxegbpr.info/app/](https://gxegbpr.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
