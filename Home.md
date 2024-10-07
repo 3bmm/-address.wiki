@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.10.5 最新地址】：[https://oahmryh.info](https://oahmryh.info)
+### 👉【2024.10.7 最新地址】：[https://xfqybqc.info](https://xfqybqc.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://fbuzkui.info/app/](https://fbuzkui.info/app/)
+### 👉【迷妹网APP下载地址】：[https://fuhgcez.info/app/](https://fuhgcez.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
