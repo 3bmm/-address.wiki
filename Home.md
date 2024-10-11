@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.10.10 最新地址】：[https://gqjbins.info](https://gqjbins.info)
+### 👉【2024.10.11 最新地址】：[https://udsbcsl.info](https://udsbcsl.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://zjvxnyr.info/app/](https://zjvxnyr.info/app/)
+### 👉【迷妹网APP下载地址】：[https://hhdbukg.info/app/](https://hhdbukg.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
