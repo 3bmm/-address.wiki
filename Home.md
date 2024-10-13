@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.10.12 最新地址】：[https://xsgwvmw.info](https://xsgwvmw.info)
+### 👉【2024.10.13 最新地址】：[https://khkvios.info](https://khkvios.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://fmdweac.info/app/](https://fmdweac.info/app/)
+### 👉【迷妹网APP下载地址】：[https://khbmlko.info/app/](https://khbmlko.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
