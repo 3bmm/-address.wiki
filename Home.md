@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.10.15 最新地址】：[https://ygvignf.info](https://ygvignf.info)
+### 👉【2024.10.16 最新地址】：[https://nvndhlg.info](https://nvndhlg.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://xolmfpc.info/app/](https://xolmfpc.info/app/)
+### 👉【迷妹网APP下载地址】：[https://qnjazcn.info/app/](https://qnjazcn.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
