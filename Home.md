@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.10.17 最新地址】：[https://vterspr.info](https://vterspr.info)
+### 👉【2024.10.18 最新地址】：[https://izjrlbl.info](https://izjrlbl.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://zyiinti.info/app/](https://zyiinti.info/app/)
+### 👉【迷妹网APP下载地址】：[https://xagkotb.info/app/](https://xagkotb.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
