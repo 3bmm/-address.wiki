@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.10.19 最新地址】：[https://deqcnuv.info](https://deqcnuv.info)
+### 👉【2024.10.20 最新地址】：[https://ejiggao.info](https://ejiggao.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://uzhfezt.info/app/](https://uzhfezt.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ffntucx.info/app/](https://ffntucx.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
