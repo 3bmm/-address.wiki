@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.10.22 最新地址】：[https://xjdfoep.info](https://xjdfoep.info)
+### 👉【2024.10.23 最新地址】：[https://hlfyeoh.info](https://hlfyeoh.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://eilcmxi.info/app/](https://eilcmxi.info/app/)
+### 👉【迷妹网APP下载地址】：[https://emebdvc.info/app/](https://emebdvc.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
