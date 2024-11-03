@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.11.2 最新地址】：[https://mwbkbii.info](https://mwbkbii.info)
+### 👉【2024.11.3 最新地址】：[https://qpjufls.info](https://qpjufls.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://goruzpp.info/app/](https://goruzpp.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ymfzpvj.info/app/](https://ymfzpvj.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
