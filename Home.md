@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.11.4 最新地址】：[https://xhfasfb.info](https://xhfasfb.info)
+### 👉【2024.11.5 最新地址】：[https://okivgzp.info](https://okivgzp.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://yeuvevr.info/app/](https://yeuvevr.info/app/)
+### 👉【迷妹网APP下载地址】：[https://vnaotrt.info/app/](https://vnaotrt.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
