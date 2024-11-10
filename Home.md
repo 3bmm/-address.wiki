@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.11.9 最新地址】：[https://bpccltu.info](https://bpccltu.info)
+### 👉【2024.11.10 最新地址】：[https://swpuafa.info](https://swpuafa.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://kzkzgxr.info/app/](https://kzkzgxr.info/app/)
+### 👉【迷妹网APP下载地址】：[https://oaofyrv.info/app/](https://oaofyrv.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
