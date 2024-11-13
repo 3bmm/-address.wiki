@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.11.12 最新地址】：[https://fbcyfjq.info](https://fbcyfjq.info)
+### 👉【2024.11.13 最新地址】：[https://xsaebtk.info](https://xsaebtk.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://pfpimgv.info/app/](https://pfpimgv.info/app/)
+### 👉【迷妹网APP下载地址】：[https://mvrmtpd.info/app/](https://mvrmtpd.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
