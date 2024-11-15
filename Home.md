@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.11.14 最新地址】：[https://ddnljii.info](https://ddnljii.info)
+### 👉【2024.11.15 最新地址】：[https://zvmbqjz.info](https://zvmbqjz.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://fafxvzp.info/app/](https://fafxvzp.info/app/)
+### 👉【迷妹网APP下载地址】：[https://cupahkt.info/app/](https://cupahkt.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
