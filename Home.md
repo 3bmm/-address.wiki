@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.11.23 最新地址】：[https://njcurdr.info](https://njcurdr.info)
+### 👉【2024.11.24 最新地址】：[https://vxzzlpf.info](https://vxzzlpf.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://iboncxq.info/app/](https://iboncxq.info/app/)
+### 👉【迷妹网APP下载地址】：[https://bptppre.info/app/](https://bptppre.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
