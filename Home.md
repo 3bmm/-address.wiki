@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2024.11.29 最新地址】：[https://uwzhixj.info](https://uwzhixj.info)
+### 👉【2024.12.3 最新地址】：[https://gvqzafq.info](https://gvqzafq.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://oqyhlfi.info/app/](https://oqyhlfi.info/app/)
+### 👉【迷妹网APP下载地址】：[https://pcovlod.info/app/](https://pcovlod.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
