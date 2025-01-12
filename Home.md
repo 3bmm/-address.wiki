@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.1.8 最新地址】：[https://qkolpfp.info](https://qkolpfp.info)
+### 👉【2025.1.12 最新地址】：[https://mzccxkz.info](https://mzccxkz.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ojeugye.info/app/](https://ojeugye.info/app/)
+### 👉【迷妹网APP下载地址】：[https://uylcuuc.info/app/](https://uylcuuc.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
