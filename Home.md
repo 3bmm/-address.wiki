@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.2.1 最新地址】：[https://ipabqvs.info](https://ipabqvs.info)
+### 👉【2025.2.6 最新地址】：[https://avzrlij.info](https://avzrlij.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://qzzvqfs.info/app/](https://qzzvqfs.info/app/)
+### 👉【迷妹网APP下载地址】：[https://nudhczc.info/app/](https://nudhczc.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
