@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.2.10 最新地址】：[https://iimafxe.info](https://iimafxe.info)
+### 👉【2025.2.19 最新地址】：[https://guvpedg.info](https://guvpedg.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://xvlgira.info/app/](https://xvlgira.info/app/)
+### 👉【迷妹网APP下载地址】：[https://guulmjs.info/app/](https://guulmjs.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
