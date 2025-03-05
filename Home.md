@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.2.26 最新地址】：[https://midhdnh.info](https://midhdnh.info)
+### 👉【2025.3.5 最新地址】：[https://qowvrxp.info](https://qowvrxp.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://xhmppvu.info/app/](https://xhmppvu.info/app/)
+### 👉【迷妹网APP下载地址】：[https://auzrcoo.info/app/](https://auzrcoo.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
