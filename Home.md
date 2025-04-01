@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.3.21 最新地址】：[https://dduxcgr.info](https://dduxcgr.info)
+### 👉【2025.4.1 最新地址】：[https://iipvtyz.info](https://iipvtyz.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://efkitih.info/app/](https://efkitih.info/app/)
+### 👉【迷妹网APP下载地址】：[https://qvhoilx.info/app/](https://qvhoilx.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
