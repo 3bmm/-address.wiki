@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.4.10 最新地址】：[https://hbzwphq.info](https://hbzwphq.info)
+### 👉【2025.4.13 最新地址】：[https://fwndpxn.info](https://fwndpxn.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://nnqwkgh.info/app/](https://nnqwkgh.info/app/)
+### 👉【迷妹网APP下载地址】：[https://vajkfxc.info/app/](https://vajkfxc.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
