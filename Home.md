@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.4.27 最新地址】：[https://wkoirka.info](https://wkoirka.info)
+### 👉【2025.5.1 最新地址】：[https://ywiddjf.info](https://ywiddjf.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://sauzofo.info/app/](https://sauzofo.info/app/)
+### 👉【迷妹网APP下载地址】：[https://mwvulwz.info/app/](https://mwvulwz.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
