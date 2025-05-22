@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.5.6 最新地址】：[https://ytlnxpq.info](https://ytlnxpq.info)
+### 👉【2025.5.22 最新地址】：[https://vdkjznk.info](https://vdkjznk.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://xbzcvkx.info/app/](https://xbzcvkx.info/app/)
+### 👉【迷妹网APP下载地址】：[https://omisipo.info/app/](https://omisipo.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
