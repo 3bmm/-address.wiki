@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.5.31 最新地址】：[https://ugzgcce.info](https://ugzgcce.info)
+### 👉【2025.6.1 最新地址】：[https://ddcwjtt.info](https://ddcwjtt.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://aqtlwcc.info/app/](https://aqtlwcc.info/app/)
+### 👉【迷妹网APP下载地址】：[https://rxfvtlf.info/app/](https://rxfvtlf.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
