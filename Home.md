@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.6.20 最新地址】：[https://ybhdeeg.info](https://ybhdeeg.info)
+### 👉【2025.7.4 最新地址】：[https://qccyttq.info](https://qccyttq.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://xfravqx.info/app/](https://xfravqx.info/app/)
+### 👉【迷妹网APP下载地址】：[https://jcxntix.info/app/](https://jcxntix.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
