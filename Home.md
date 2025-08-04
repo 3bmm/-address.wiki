@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.7.26 最新地址】：[https://fdzagmq.info](https://fdzagmq.info)
+### 👉【2025.8.4 最新地址】：[https://dpqcnke.info](https://dpqcnke.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://qmadbgn.info/app/](https://qmadbgn.info/app/)
+### 👉【迷妹网APP下载地址】：[https://jfvqpfi.info/app/](https://jfvqpfi.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
