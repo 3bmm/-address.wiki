@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.8.12 最新地址】：[https://ocpmqte.info](https://ocpmqte.info)
+### 👉【2025.8.21 最新地址】：[https://lnhwhxn.info](https://lnhwhxn.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://espydnf.info/app/](https://espydnf.info/app/)
+### 👉【迷妹网APP下载地址】：[https://krkeyge.info/app/](https://krkeyge.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
