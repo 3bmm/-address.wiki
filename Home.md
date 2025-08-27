@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.8.21 最新地址】：[https://lnhwhxn.info](https://lnhwhxn.info)
+### 👉【2025.8.27 最新地址】：[https://yxnmosb.info](https://yxnmosb.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://krkeyge.info/app/](https://krkeyge.info/app/)
+### 👉【迷妹网APP下载地址】：[https://pwpsolz.info/app/](https://pwpsolz.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
