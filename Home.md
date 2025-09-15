@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.9.13 最新地址】：[https://yrqgzzs.info](https://yrqgzzs.info)
+### 👉【2025.9.15 最新地址】：[https://xeykgdn.info](https://xeykgdn.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ocpdsko.info/app/](https://ocpdsko.info/app/)
+### 👉【迷妹网APP下载地址】：[https://zgpyocj.info/app/](https://zgpyocj.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
