@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.10.14 最新地址】：[https://bewacqb.info](https://bewacqb.info)
+### 👉【2025.10.22 最新地址】：[https://ondmaml.info](https://ondmaml.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://bewacqb.info/app/](https://bewacqb.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ondmaml.info/app/](https://ondmaml.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
