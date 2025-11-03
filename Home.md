@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.10.22 最新地址】：[https://ondmaml.info](https://ondmaml.info)
+### 👉【2025.11.3 最新地址】：[https://eixdroq.info](https://eixdroq.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ondmaml.info/app/](https://ondmaml.info/app/)
+### 👉【迷妹网APP下载地址】：[https://eixdroq.info/app/](https://eixdroq.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
