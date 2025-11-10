@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.11.3 最新地址】：[https://eixdroq.info](https://eixdroq.info)
+### 👉【2025.11.10 最新地址】：[https://jzgysag.info](https://jzgysag.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://eixdroq.info/app/](https://eixdroq.info/app/)
+### 👉【迷妹网APP下载地址】：[https://jzgysag.info/app/](https://jzgysag.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
