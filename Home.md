@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2025.12.10 最新地址】：[https://mupokcm.info](https://mupokcm.info)
+### 👉【2025.12.18 最新地址】：[https://oytzlmh.info](https://oytzlmh.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://mupokcm.info/app/](https://mupokcm.info/app/)
+### 👉【迷妹网APP下载地址】：[https://oytzlmh.info/app/](https://oytzlmh.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
