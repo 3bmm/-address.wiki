@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.2.15 最新地址】：[https://yiurdcj.info](https://yiurdcj.info)
+### 👉【2026.2.24 最新地址】：[https://ildvyea.info](https://ildvyea.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://yiurdcj.info/app/](https://yiurdcj.info/app/)
+### 👉【迷妹网APP下载地址】：[https://ildvyea.info/app/](https://ildvyea.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
