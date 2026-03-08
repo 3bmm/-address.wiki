@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.3.1 最新地址】：[https://rerdwes.info](https://rerdwes.info)
+### 👉【2026.3.8 最新地址】：[https://curaoyw.info](https://curaoyw.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://rerdwes.info/app/](https://rerdwes.info/app/)
+### 👉【迷妹网APP下载地址】：[https://curaoyw.info/app/](https://curaoyw.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
