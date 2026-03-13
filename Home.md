@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.3.12 最新地址】：[https://otlofmy.info](https://otlofmy.info)
+### 👉【2026.3.13 最新地址】：[https://vhhzxaa.info](https://vhhzxaa.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://otlofmy.info/app/](https://otlofmy.info/app/)
+### 👉【迷妹网APP下载地址】：[https://vhhzxaa.info/app/](https://vhhzxaa.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
