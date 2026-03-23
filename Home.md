@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.3.22 最新地址】：[https://zheglam.info](https://zheglam.info)
+### 👉【2026.3.23 最新地址】：[https://dedryyp.info](https://dedryyp.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://zheglam.info/app/](https://zheglam.info/app/)
+### 👉【迷妹网APP下载地址】：[https://dedryyp.info/app/](https://dedryyp.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
