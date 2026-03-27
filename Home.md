@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.3.26 最新地址】：[https://ufdktnm.info](https://ufdktnm.info)
+### 👉【2026.3.27 最新地址】：[https://quxpzpe.info](https://quxpzpe.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://ufdktnm.info/app/](https://ufdktnm.info/app/)
+### 👉【迷妹网APP下载地址】：[https://quxpzpe.info/app/](https://quxpzpe.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
