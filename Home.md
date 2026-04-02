@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.4.1 最新地址】：[https://buejfia.info](https://buejfia.info)
+### 👉【2026.4.2 最新地址】：[https://hzhcevd.info](https://hzhcevd.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://buejfia.info/app/](https://buejfia.info/app/)
+### 👉【迷妹网APP下载地址】：[https://hzhcevd.info/app/](https://hzhcevd.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
