@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.4.29 最新地址】：[https://otxzpsv.info](https://otxzpsv.info)
+### 👉【2026.5.1 最新地址】：[https://iqlhoud.info](https://iqlhoud.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://otxzpsv.info/app/](https://otxzpsv.info/app/)
+### 👉【迷妹网APP下载地址】：[https://iqlhoud.info/app/](https://iqlhoud.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
