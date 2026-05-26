@@ -1,14 +1,12 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.5.23 最新地址】：[https://odwakvz.info](https://odwakvz.info)
+### 👉【2026.5.26 最新地址】：[https://qdhwyxk.info](https://qdhwyxk.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://odwakvz.info/app/](https://odwakvz.info/app/)
+### 👉【迷妹网APP下载地址】：[https://qdhwyxk.info/app/](https://qdhwyxk.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
-### 👉【苹果防劫教程】：[https://sfkai.com/#ios-mobile](https://sfkai.com/#ios-mobile)
-***
-### 👉【安卓防劫教程】：[https://sfkai.com/#android-mobile](https://sfkai.com/#android-mobile)
+### 👉【永久域名（需翻墙）】：[https://3bmm.com](https://3bmm.com)
 ***
 ### 👉【邮箱联系方式】：0dmm.com@gmail.com（以上地址无法访问请发送任意内容获取最新地址）
 ***
