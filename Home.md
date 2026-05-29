@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.5.26 最新地址】：[https://qdhwyxk.info](https://qdhwyxk.info)
+### 👉【2026.5.29 最新地址】：[https://qfciyqf.info](https://qfciyqf.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://qdhwyxk.info/app/](https://qdhwyxk.info/app/)
+### 👉【迷妹网APP下载地址】：[https://qfciyqf.info/app/](https://qfciyqf.info/app/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
