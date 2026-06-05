@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.6.2 最新地址】：[https://umxyhix.info](https://umxyhix.info)
+### 👉【2026.6.5 最新地址】：[https://fzupxpf.info](https://fzupxpf.info)
 ***
-### 👉【迷妹网APP下载地址】：[https://umxyhix.info/app/](https://umxyhix.info/app/)
+### 👉【 迷妹网  最新地址】：[https://vkslycm.info](https://vkslycm.info)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
