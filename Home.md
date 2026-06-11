@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.6.11 最新地址】：[https://cjealho.info](https://cjealho.info)
+### 👉【2026.6.11 最新地址】：[https://dbiwlfa.info](https://dbiwlfa.info)
 ***
-### 👉【 迷妹网  最新地址】：[https://ooelfzo.info](https://ooelfzo.info)
+### 👉【 迷妹网  最新地址】：[https://nophrhv.info](https://nophrhv.info)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
