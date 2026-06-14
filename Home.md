@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.6.13 最新地址】：[https://egmhoux.info](https://egmhoux.info)
+### 👉【2026.6.14 最新地址】：[https://fajevae.info](https://fajevae.info)
 ***
-### 👉【 迷妹网  最新地址】：[https://suslolc.info](https://suslolc.info)
+### 👉【 迷妹网  最新地址】：[https://qamtnlq.info](https://qamtnlq.info)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
