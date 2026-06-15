@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.6.14 最新地址】：[https://fajevae.info](https://fajevae.info)
+### 👉【2026.6.15 最新地址】：[https://vnpiuhr.info](https://vnpiuhr.info)
 ***
-### 👉【 迷妹网  最新地址】：[https://qamtnlq.info](https://qamtnlq.info)
+### 👉【 迷妹网  最新地址】：[https://uuvjvoc.info](https://uuvjvoc.info)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
