@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.6.15 最新地址】：[https://vnpiuhr.info](https://vnpiuhr.info)
+### 👉【2026.6.17 最新地址】：[https://bxsgtrs.info](https://bxsgtrs.info)
 ***
-### 👉【 迷妹网  最新地址】：[https://uuvjvoc.info](https://uuvjvoc.info)
+### 👉【 迷妹网  最新地址】：[https://akfoshu.info](https://akfoshu.info)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
