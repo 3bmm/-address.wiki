@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.6.17 最新地址】：[https://bxsgtrs.info](https://bxsgtrs.info)
+### 👉【2026.6.18 最新地址】：[https://ibyelom.info](https://ibyelom.info)
 ***
-### 👉【 迷妹网  最新地址】：[https://akfoshu.info](https://akfoshu.info)
+### 👉【 迷妹网  最新地址】：[https://qpdbjjx.info](https://qpdbjjx.info)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
