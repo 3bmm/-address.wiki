@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.6.18 最新地址】：[https://ibyelom.info](https://ibyelom.info)
+### 👉【2026.6.19 最新地址】：[https://lfkusnz.info](https://lfkusnz.info)
 ***
-### 👉【 迷妹网  最新地址】：[https://qpdbjjx.info](https://qpdbjjx.info)
+### 👉【 迷妹网  最新地址】：[https://ysjooyb.info](https://ysjooyb.info)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
