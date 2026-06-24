@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.6.20 最新地址】：[https://upumkxx.info](https://upumkxx.info)
+### 👉【2026.6.24 最新地址】：[https://fjuqqyc.info](https://fjuqqyc.info)
 ***
-### 👉【 迷妹网  最新地址】：[https://hzatnhu.info](https://hzatnhu.info)
+### 👉【 迷妹网  最新地址】：[https://eragvix.info](https://eragvix.info)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
