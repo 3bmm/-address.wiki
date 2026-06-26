@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.6.24 最新地址】：[https://fjuqqyc.info](https://fjuqqyc.info)
+### 👉【2026.6.26 最新地址】：[https://pmwanas.info](https://pmwanas.info)
 ***
-### 👉【 迷妹网  最新地址】：[https://eragvix.info](https://eragvix.info)
+### 👉【 迷妹网  最新地址】：[https://xufcktl.info](https://xufcktl.info)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
