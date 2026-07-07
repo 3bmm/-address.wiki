@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.7.5 最新地址】：[https://vkayrtz.info](https://vkayrtz.info)
+### 👉【2026.7.7 最新地址】：[https://zafucxo.info](https://zafucxo.info)
 ***
-### 👉【 迷妹网  最新地址】：[https://oahgtmr.info](https://oahgtmr.info)
+### 👉【 迷妹网  最新地址】：[https://vppmeqw.info](https://vppmeqw.info)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
