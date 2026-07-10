@@ -1,8 +1,8 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.7.7 最新地址】：[https://zafucxo.info](https://zafucxo.info)
+### 👉【2026.7.11 最新地址】：[https://mkzmgpn.info/mm/](https://mkzmgpn.info/mm/)
 ***
-### 👉【 迷妹网  最新地址】：[https://vppmeqw.info](https://vppmeqw.info)
+### 👉【 迷妹网  最新地址】：[https://dxpmfrs.info/mm/](https://dxpmfrs.info/mm/)
 ***
 ### 👉【最近本站被无良网站劫持严重，请用户更改路由器设置防止劫持】
 ***
