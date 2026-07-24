@@ -1,6 +1,6 @@
 # ````````❤️迷妹网 免翻墙地址发布页❤️````````
 ***
-### 👉【2026.7.13 最新地址】：[https://uptjdzh.info/mm/](https://uptjdzh.info/mm/)
+### 👉【2026.7.24 最新地址】：[https://uptjdzh.info/mm/](https://uptjdzh.info/mm/)
 ***
 ### 👉【 迷妹网  最新地址】：[https://dxpmfrs.info/mm/](https://dxpmfrs.info/mm/)
 ***
